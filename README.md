@@ -6,7 +6,7 @@ Adi, Julia
 
 ---
 
-**Planned UI** — target layout; not the current build.
+**Planned UI**
 
 ![Planned autonomy dashboard](frontend/public/planned-autonomy-dashboard.png)
 
